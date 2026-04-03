@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-base:     #080d18;
+  --bg-surface:  #0e1525;
+  --bg-card:     #121c2e;
+  --bg-elevated: #182236;
+  --bg-hover:    #1e2d46;
+  --gold:        #c9a84c;
+  --gold-lt:     #e2c07a;
+  --gold-dim:    rgba(201,168,76,0.13);
+  --gold-bdr:    rgba(201,168,76,0.28);
+  --green:       #34d399;
+  --green-dim:   rgba(52,211,153,0.11);
+  --red:         #f87171;
+  --red-dim:     rgba(248,113,113,0.11);
+  --blue:        #60a5fa;
+  --blue-dim:    rgba(96,165,250,0.11);
+  --text-1:      #eef2ff;
+  --text-2:      #7b93bb;
+  --text-3:      #3d5070;
+  --bdr:         rgba(255,255,255,0.06);
+  --bdr-strong:  rgba(255,255,255,0.11);
+  --r:    12px;
+  --r-sm: 7px;
+  --r-lg: 18px;
+  --sh:    0 4px 28px rgba(0,0,0,0.5);
+  --sh-sm: 0 2px 14px rgba(0,0,0,0.35);
+  --sidebar: 230px;
+  --topbar:  64px;
+  --t: 0.18s cubic-bezier(.4,0,.2,1);
+  --t-slow: 0.38s cubic-bezier(.4,0,.2,1);
+}
+
+[data-theme="light"] {
+  --bg-base:     #f1f5f9;
+  --bg-surface:  #ffffff;
+  --bg-card:     #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-hover:    #f1f5f9;
+  --text-1:      #0f172a;
+  --text-2:      #64748b;
+  --text-3:      #94a3b8;
+  --bdr:         rgba(0,0,0,0.07);
+  --bdr-strong:  rgba(0,0,0,0.12);
+  --sh:    0 4px 20px rgba(0,0,0,0.07);
+  --sh-sm: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 15px; }
+body {
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: var(--bg-base);
+  color: var(--text-1);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: inherit; border: none; background: none; }
+input, select, textarea { font-family: inherit; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bdr-strong); border-radius: 2px; }
+
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line { stroke: var(--bdr) !important; }
+.recharts-text { fill: var(--text-3) !important; font-family: 'Outfit',sans-serif !important; font-size:11px !important; }
+
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(14px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:.3} }
+.fade-up { animation: fadeUp 0.4s ease both; }
